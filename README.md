@@ -1,6 +1,8 @@
 # korl-hns.github.io
 
-대한이비인후과학회 소프트웨어 목록 페이지입니다. 주소: https://korl-hns.github.io/
+대한이비인후과학회 소프트웨어 목록 페이지입니다.
+
+**👉 사이트 바로가기: [korl-hns.github.io](https://korl-hns.github.io/)**
 
 ## 공통 디자인 (`design/v1/korl.css`)
 
